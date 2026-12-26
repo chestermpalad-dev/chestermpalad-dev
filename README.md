@@ -35,7 +35,7 @@ I'm currently seeking a **remote software engineering internship (OJT) starting 
 
 </details>
 
-[Live website](https://thesyncsystem.online/) · [Source code](https://github.com/chestermpalad-dev/TheSync)
+[Live website](https://thesyncsystem.online/)
 
 <a href="https://bilynzo.vercel.app/">
   <img src="./profile-media/bilynzo.svg" width="100%" alt="Bilynzo — E-commerce marketplace with desktop and mobile previews. Open the live app." />
